@@ -1,0 +1,321 @@
+[
+  {
+    "pi": "Robert Sanders",
+    "aff": "University of Sydney",
+    "disease": "Delirium",
+    "question": "Use PET imaging to detect metabolic activity between anaesthesized and non-anaesthesized animals.",
+    "target": "GLUT; Hexokinase",
+    "tracer": "18F-FDG",
+    "supplier": "Commercial",
+    "funded": "Full",
+    "status": "Active",
+    "notes": "We have met a few times with Rob and proposed a delayed imaging protocol to compare metabolic activity between anaesthesised and non-anaesthesized animals. He agreed to work on an animal ethics application, but progress has been limited. He previously indicated that he had no team to work on the project. We may need to contact him again.",
+    "meetings": [
+      [
+        "15/12/2020",
+        "11:00"
+      ],
+      [
+        "10/03/2021",
+        "10:00"
+      ],
+      [
+        "13/04/2021",
+        "09:00"
+      ]
+    ]
+  },
+  {
+    "pi": "Steven Meikle",
+    "aff": "University of Sydney",
+    "disease": "Dopamine D2 receptor imaging in peripheral tissues",
+    "question": "PET imaging of amphetamine-induced whole-body dopamine signals in wild-type rats.",
+    "target": "Dopamine receptors and transporters",
+    "tracer": "[18F]fallypride",
+    "supplier": "Hospital NSW",
+    "funded": "Full",
+    "status": "Active",
+    "notes": "",
+    "meetings": [
+      [
+        "17/06/2026",
+        ""
+      ]
+    ]
+  },
+  {
+    "pi": "Pegha Varamini",
+    "aff": "University of Sydney",
+    "disease": "Targeted peptide-based radiotheranostic agents in breast cancer models",
+    "question": "A targeted Lu-peptide agent for triple-negative breast cancer.",
+    "target": "LHRH receptor",
+    "tracer": "177Lu-peptide; FDG",
+    "supplier": "Hospital NSW",
+    "funded": "Pilot",
+    "status": "Active",
+    "notes": "",
+    "meetings": []
+  },
+  {
+    "pi": "Hien Duong",
+    "aff": "University of Sydney",
+    "disease": "Zirconium-89-labelled bacteriophages",
+    "question": "Track phage biodistribution and replication in a pneumonia mouse model using Zr-89 PET imaging.",
+    "target": "Bacteria",
+    "tracer": "89Zr-Phage",
+    "supplier": "In-house",
+    "funded": "Full",
+    "status": "Active",
+    "notes": "Pilot study on healthy mice and 10 infected mice completed in May 2026. Planned additional five infected mice for a 24-hour time point in July/August.",
+    "meetings": []
+  },
+  {
+    "pi": "Luke Henderson; Kevin Quay",
+    "aff": "University of Sydney",
+    "disease": "Chronic pain",
+    "question": "Prevent the transition from acute to chronic pain. The role of neural and non-neural factors.",
+    "target": "Astrogliosis",
+    "tracer": "18F-Derpenyl",
+    "supplier": "Interstate NIF Node",
+    "funded": "Full",
+    "status": "On Hold",
+    "notes": "The project cannot currently proceed in Sydney because of limited radiochemistry capabilities in NSW. Imaging may be performed at an interstate NIF node.",
+    "meetings": [
+      [
+        "20/01/2021",
+        "12:00"
+      ],
+      [
+        "31/03/2021",
+        "10:00"
+      ],
+      [
+        "21/02/2022",
+        "11:00"
+      ]
+    ]
+  },
+  {
+    "pi": "Carolyn Sue; Ella Somerville",
+    "aff": "University of Sydney; Kolling Institute",
+    "disease": "Mitochondrial disease",
+    "question": "Is TSPO a readout for mitochondrial function in mitochondrial disease?",
+    "target": "TSPO",
+    "tracer": "18F-FEMPA; 18F-PBR111; 18F-DPA-714",
+    "supplier": "Interstate NIF Node",
+    "funded": "Pending",
+    "status": "Pilot",
+    "notes": "Pilot project to acquire initial data for a larger NHMRC application. The group may have applied for a Mito Foundation seed grant; outcome needs follow-up.",
+    "meetings": [
+      [
+        "29/09/2021",
+        "15:00"
+      ],
+      [
+        "15/10/2021",
+        "15:00"
+      ]
+    ]
+  },
+  {
+    "pi": "Nicola Giannotti",
+    "aff": "University of Sydney",
+    "disease": "Vascular diseases",
+    "question": "General interest in PET imaging for cardiovascular and cerebrovascular diseases.",
+    "target": "",
+    "tracer": "18F-FDG",
+    "supplier": "Commercial",
+    "funded": "Pending",
+    "status": "On Hold",
+    "notes": "Interested in how Sydney Imaging can support future projects. No funding at this stage; maintain contact for future imaging opportunities.",
+    "meetings": [
+      [
+        "25/06/2021",
+        "10:00"
+      ]
+    ]
+  },
+  {
+    "pi": "Richard Banati",
+    "aff": "University of Sydney; ANSTO",
+    "disease": "Inflammation",
+    "question": "Assess different TSPO tracers in a TSPO/KO mouse model.",
+    "target": "TSPO",
+    "tracer": "18F-FEMPA; 18F-PBR111; 18F-DPA-714",
+    "supplier": "Interstate NIF Node",
+    "funded": "Full",
+    "status": "Cancelled",
+    "notes": "Initially planned to compare TSPO tracer selectivity and non-specific binding, followed by studies in irradiated mice and potential clinical translation using Total Body PET.",
+    "meetings": [
+      [
+        "23/02/2022",
+        "14:00"
+      ]
+    ]
+  },
+  {
+    "pi": "Deniz Kirik",
+    "aff": "Lund University; University of Sydney",
+    "disease": "Parkinson's disease",
+    "question": "Investigate the development and progression of Parkinson's disease.",
+    "target": "Dopamine receptors and transporters",
+    "tracer": "18F-Fallypride; 18F-FDOPA",
+    "supplier": "Interstate NIF Node",
+    "funded": "Pending",
+    "status": "Cancelled",
+    "notes": "Previous discussions encountered barriers including large-animal PET/MR limitations, radiotracer availability and delays in arrival to Sydney. Most imaging was arranged elsewhere.",
+    "meetings": [
+      [
+        "30/10/2020",
+        "17:30"
+      ],
+      [
+        "31/03/2021",
+        "10:00"
+      ]
+    ]
+  },
+  {
+    "pi": "Kay Double",
+    "aff": "BMC, University of Sydney",
+    "disease": "Parkinson's disease",
+    "question": "Copper as a target for Parkinson's disease.",
+    "target": "?",
+    "tracer": "F18-Cu imaging using Liz's ligand",
+    "supplier": "In-house",
+    "funded": "Pending",
+    "status": "On Hold",
+    "notes": "Email on 08/03/2022 requesting information for an NFMRI grant application EOI to study an 18F-Cu-based tracer for neurodegenerative disorders.",
+    "meetings": []
+  },
+  {
+    "pi": "Erika Gyengesi; Garry Niedermayer",
+    "aff": "University of Western Sydney",
+    "disease": "Alzheimer's disease",
+    "question": "Use TSPO imaging to study the reversal effect of new therapies in neurodegenerative disease models.",
+    "target": "TSPO; cholinergic cells/axons",
+    "tracer": "18F-FEMPA; [18F]-FEOBV; 18F-PBR111; 18F-DPA-714",
+    "supplier": "Interstate NIF Node",
+    "funded": "Full",
+    "status": "On Hold",
+    "notes": "Interested in vesicular acetylcholine transporter (VAChT) and TSPO imaging in neurodegenerative disease mouse models.",
+    "meetings": []
+  },
+  {
+    "pi": "Orazio Vittorio",
+    "aff": "UNSW",
+    "disease": "Neuroblastoma; glioma",
+    "question": "Copper as a target for neuroblastoma and glioma.",
+    "target": "Copper transporter 1",
+    "tracer": "64CuCl2; 18F-FDG",
+    "supplier": "Interstate NIF Node",
+    "funded": "Partial",
+    "status": "Cancelled",
+    "notes": "Proposed PET imaging for neuroblastoma and glioma cancer models.",
+    "meetings": []
+  },
+  {
+    "pi": "Georgio Katsifis",
+    "aff": "University of Sydney",
+    "disease": "Head and neck",
+    "question": "Imaging bone growth in a mesh implant using PET and MRI.",
+    "target": "?",
+    "tracer": "18F-Sodium Fluoride (NaF)",
+    "supplier": "Commercial",
+    "funded": "Pending",
+    "status": "Cancelled",
+    "notes": "Bone implant developed with David McKenzie to support osteoblast growth. PET/MRI was proposed because micro-CT did not provide sufficient contrast. Original meeting date supplied as 23/0/2022; invalid date, not imported.",
+    "meetings": []
+  },
+  {
+    "pi": "Yu Jing Wen Xi; Peyman",
+    "aff": "UNSW",
+    "disease": "Coal PET",
+    "question": "PET imaging of liquid displacement during gas injection in coal during two-phase flow.",
+    "target": "N/A",
+    "tracer": "18F-FDG; 68GaCl4",
+    "supplier": "Commercial",
+    "funded": "Full",
+    "status": "Active",
+    "notes": "",
+    "meetings": []
+  },
+  {
+    "pi": "Jenny Gamble",
+    "aff": "Centenary Institute",
+    "disease": "Alzheimer's disease",
+    "question": "Establish dysfunctional vasculature as a therapeutic target for Alzheimer's disease and cerebral vascular angiopathy (CAA).",
+    "target": "Metabolism; flutemetamol (amyloid); inflammation",
+    "tracer": "FDG; TSPO",
+    "supplier": "Commercial",
+    "funded": "Pending",
+    "status": "Unknown",
+    "notes": "Subject to funding application.",
+    "meetings": []
+  },
+  {
+    "pi": "Lipin Loo",
+    "aff": "University of Sydney",
+    "disease": "Chronic pain — spinal cord imaging",
+    "question": "Neuroinflammation in spinal cord.",
+    "target": "SDM-8; FDG",
+    "tracer": "18F-SDM-8",
+    "supplier": "",
+    "funded": "Full",
+    "status": "On Hold",
+    "notes": "Lipin planned to look for a suitable tracer because currently available radiotracers may not be appropriate (AP, 05/02/2025).",
+    "meetings": []
+  },
+  {
+    "pi": "Phil Hogg; Aster",
+    "aff": "Centenary Institute",
+    "disease": "Neurodegenerative disease",
+    "question": "Cell death indicator in neurodegeneration.",
+    "target": "Cell death indicator",
+    "tracer": "68Ga-CDI",
+    "supplier": "Hospital/Commercial",
+    "funded": "Pilot",
+    "status": "Completed",
+    "notes": "",
+    "meetings": []
+  },
+  {
+    "pi": "Telix Pharma",
+    "aff": "Commercial",
+    "disease": "Cancer therapeutics",
+    "question": "",
+    "target": "",
+    "tracer": "Zr-89; Lu-177; alpha emitters (?)",
+    "supplier": "",
+    "funded": "Full",
+    "status": "Cancelled",
+    "notes": "Ovarian cancer model and radiotherapy.",
+    "meetings": []
+  },
+  {
+    "pi": "Michael Bowen",
+    "aff": "University of Sydney",
+    "disease": "Neuroimaging",
+    "question": "18F-Fallypride PET imaging of alcohol-induced dopamine release in the mouse brain.",
+    "target": "Dopamine (D2/D3) receptor imaging",
+    "tracer": "18F-Fallypride",
+    "supplier": "",
+    "funded": "Pilot",
+    "status": "On Hold",
+    "notes": "Dopamine (D2/D3) receptor imaging in mice and rats.",
+    "meetings": []
+  },
+  {
+    "pi": "GlyTherix",
+    "aff": "Commercial",
+    "disease": "",
+    "question": "",
+    "target": "",
+    "tracer": "Zr-89; Lu-177",
+    "supplier": "",
+    "funded": "",
+    "status": "Active",
+    "notes": "",
+    "meetings": []
+  }
+]
